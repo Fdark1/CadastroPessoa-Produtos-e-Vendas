@@ -33,14 +33,4 @@ No menu **Comercial**, escolha **Cadastro de produtos** ou **Vendas**. Cadastre 
 
 ## Integrantes e participação
 
-Preencher antes da entrega com os nomes completos e a participação real de cada integrante:
-
-- Integrante 1 – Nome completo: ____________________ – Atividades: ____________________
-- Integrante 2 – Nome completo: ____________________ – Atividades: ____________________
-- Integrante 3 – Nome completo: ____________________ – Atividades: ____________________
-- Integrante 4 – Nome completo: ____________________ – Atividades: ____________________
-- Integrante 5 – Nome completo: ____________________ – Atividades: ____________________
-
-## Observações
-
-O histórico de commits deve ser feito por cada integrante em sua própria conta Git, conforme a orientação do professor. Não foi criado histórico de commits fictício.
+Fernanda D'ark Moreira Santos
