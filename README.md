@@ -34,3 +34,4 @@ No menu **Comercial**, escolha **Cadastro de produtos** ou **Vendas**. Cadastre 
 ## Integrantes e participação
 
 Fernanda D'ark Moreira Santos
+Henrique Nazário
